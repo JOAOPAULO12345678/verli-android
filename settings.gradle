@@ -1,0 +1,2 @@
+rootProject.name = 'VerliPhoneDiagnostic'
+include ':app'
