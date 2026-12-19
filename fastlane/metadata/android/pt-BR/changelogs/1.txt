@@ -1,0 +1,1 @@
+Primeira versão: diagnóstico do aparelho com consentimento, vinculação por código à assistência, lista de apps e permissões sensíveis.
