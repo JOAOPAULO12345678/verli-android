@@ -1,0 +1,15 @@
+O Verli Phone Diagnostic é o aplicativo da assistência técnica Verli Concerto de Celulares para diagnóstico do aparelho do cliente, sempre com consentimento explícito na tela.
+
+O que ele faz:
+• Mostra diagnóstico real do aparelho: marca, modelo, versão do Android, bateria e carregamento, temperatura da bateria, memória RAM, armazenamento, tela, rede (Wi-Fi/dados/sem rede) e tempo ligado. O que não dá para ler aparece como "não disponível" — nada é inventado.
+• Lista os aplicativos de terceiros com permissões sensíveis concedidas (câmera, microfone, localização, SMS, contatos, armazenamento etc.), somente leitura. Para isso o aplicativo declara a permissão QUERY_ALL_PACKAGES: sem ela o Android não deixa enxergar todos os apps instalados, e a lista de diagnóstico ficaria incompleta.
+• Envia o diagnóstico para o painel da assistência somente quando o cliente informa o código de vinculação fornecido pela Verli Concerto de Celulares e marca o consentimento na tela. Sem código e sem consentimento, nada é enviado.
+
+Privacidade e limites, sem letra miúda:
+• Sem monitoramento secreto: o aplicativo só lê e envia dados quando você toca nos botões e autoriza.
+• Não é antivírus e não promete proteção absoluta.
+• Não faz bypass de FRP/iCloud, não desbloqueia aparelho e não descobre senhas.
+• Somente leitura: não altera nada no celular.
+• Para enviar o diagnóstico é preciso um código de vinculação da assistência; o diagnóstico na tela e a lista de apps funcionam sem código.
+
+Software livre sob a licença GPL-3.0. Sem rastreadores, sem Google Play Services e sem bibliotecas proprietárias: usa apenas o SDK do Android.
